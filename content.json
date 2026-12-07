@@ -57,11 +57,17 @@
     },
     {
       "type": "Policy Brief",
-      "year": "In press",
+      "year": "2026",
       "title": "Assessing Japan’s counterterrorism model",
       "authors": "Amyelle Noppeney",
       "venue": "CISES (Center for International Security and Economic Strategy)",
-      "summary": "Policy brief assessing Japan’s counterterrorism model thirty years after the Aum Shinrikyo attack."
+      "cover": "images/JAPAN.jpg"
+      "summary": "How is Japan’s counterterrorism model adapting as the country shifts its security focus towards external threats? Thirty years after the 1995 Tokyo subway sarin attack, the institutions and legal framework established in its aftermath remain active. However, as Japan reshapes its national security strategy around regional threats, defence capabilities and intelligence, domestic extremism risks receiving less public and institutional attention."
+      "featured": true,
+      "links": [
+        {
+          "label": "Read online",
+          "url": "
     },
     {
       "type": "Policy Brief",
