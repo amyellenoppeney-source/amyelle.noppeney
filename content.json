@@ -3,7 +3,7 @@
   "_readme": "ALL editable content lives in this file. Keep the quotes and commas exactly as they are. Items marked placeholder:true show a 'Placeholder' tag; delete that line when the item is real.",
   "site": {
     "name": "Amyelle Noppeney",
-    "role": "Researcher and policy analyst, international security and counterterrorism",
+    "role": "Research Fellow and policy analyst, international security and counterterrorism",
     "footerNote": "",
     "nav": [
       { "id": "home", "file": "index.html", "label": "Home" },
@@ -40,6 +40,28 @@
       "summary": "Master’s thesis supervised by Dr. Blain Auer. English title : The Emergence and Expansion of Terrorism in the Kashmir Conflict and International Responses (1987–post-2001)"
     },
     {
+     "title": "Is diplomacy the best tool for peacebuilding and conflict resolution?",
+      "type": "Policy Brief",
+      "year": "In press",
+      "authors": "Amyelle Noppeney",
+      "venue": "Rise to Peace",
+      "summary": "Academic article examining the role of diplomacy in peacebuilding and conflict resolution."
+    },
+     {
+      "type": "Policy Brief",
+      "year": "2026",
+      "title": "Assessing Japan’s counterterrorism model",
+      "authors": "Amyelle Noppeney",
+      "venue": "CISES (Center for International Security and Economic Strategy)",
+      "cover": "images/JAPAN.jpg"
+      "summary": "How is Japan’s counterterrorism model adapting as the country shifts its security focus towards external threats? Thirty years after the 1995 Tokyo subway sarin attack, the institutions and legal framework established in its aftermath remain active. However, as Japan reshapes its national security strategy around regional threats, defence capabilities and intelligence, domestic extremism risks receiving less public and institutional attention."
+      "featured": true,
+      "links": [
+        {
+          "label": "Read online",
+          "url": "
+    },
+    {
       "title": "The Berlin Pride terrorist Attack: How Europe remains vulnerable",
       "type": "Briefing Note",
       "year": "2026",
@@ -54,20 +76,6 @@
           "url": "https://cises.org/2026/09/04/the-berlin-pride-terrorist-attack-how-europe-remains-vulnerable/"
         }
       ]
-    },
-    {
-      "type": "Policy Brief",
-      "year": "2026",
-      "title": "Assessing Japan’s counterterrorism model",
-      "authors": "Amyelle Noppeney",
-      "venue": "CISES (Center for International Security and Economic Strategy)",
-      "cover": "images/JAPAN.jpg"
-      "summary": "How is Japan’s counterterrorism model adapting as the country shifts its security focus towards external threats? Thirty years after the 1995 Tokyo subway sarin attack, the institutions and legal framework established in its aftermath remain active. However, as Japan reshapes its national security strategy around regional threats, defence capabilities and intelligence, domestic extremism risks receiving less public and institutional attention."
-      "featured": true,
-      "links": [
-        {
-          "label": "Read online",
-          "url": "
     },
     {
       "type": "Policy Brief",
@@ -159,14 +167,6 @@
         }
       ]
     },
-    {
-      "type": "Academic Article",
-      "year": "In press",
-      "title": "Is diplomacy the best tool for peacebuilding and conflict resolution?",
-      "authors": "Amyelle Noppeney",
-      "venue": "CISES (Center for International Security and Economic Strategy)",
-      "summary": "Academic article examining the role of diplomacy in peacebuilding and conflict resolution."
-    }
   ],
   "projects": [
     {
