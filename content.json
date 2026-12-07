@@ -48,16 +48,16 @@
       "summary": "Academic article examining the role of diplomacy in peacebuilding and conflict resolution."
     },
     {
-      "type": "Policy Brief",
-      "year": "2026",
-      "title": "Assessing Japan’s counterterrorism model",
-      "authors": "Amyelle Noppeney",
-      "venue": "CISES (Center for International Security and Economic Strategy)",
-      "cover": "images/JAPAN.jpg",
-      "summary": "How is Japan’s counterterrorism model adapting as the country shifts its security focus towards external threats? Thirty years after the 1995 Tokyo subway sarin attack, the institutions and legal framework established in its aftermath remain active. However, as Japan reshapes its national security strategy around regional threats, defence capabilities and intelligence, domestic extremism risks receiving less public and institutional attention.",
-      "featured": true,
-      "links": []
-    },
+  "type": "Policy Brief",
+  "year": "2026",
+  "title": "Assessing Japan’s counterterrorism model",
+  "authors": "Amyelle Noppeney",
+  "venue": "CISES (Center for International Security and Economic Strategy)",
+  "cover": "images/JAPAN.jpg",
+  "summary": "How is Japan’s counterterrorism model adapting as the country shifts its security focus towards external threats? Thirty years after the 1995 Tokyo subway sarin attack, the institutions and legal framework established in its aftermath remain active. However, as Japan reshapes its national security strategy around regional threats, defence capabilities and intelligence, domestic extremism risks receiving less public and institutional attention.",
+  "featured": true,
+  "links": []
+},
     {
   "title": "The Berlin Pride terrorist Attack: How Europe remains vulnerable",
   "type": "Briefing Note",
