@@ -56,29 +56,24 @@
       "cover": "images/JAPAN.jpg",
       "summary": "How is Japan’s counterterrorism model adapting as the country shifts its security focus towards external threats? Thirty years after the 1995 Tokyo subway sarin attack, the institutions and legal framework established in its aftermath remain active. However, as Japan reshapes its national security strategy around regional threats, defence capabilities and intelligence, domestic extremism risks receiving less public and institutional attention.",
       "featured": true,
-      "links": [
-        {
-          "label": "Read online",
-          "url":https://www.linkedin.com/posts/cises-uk_assessing-japans-counterterrorism-model-activity-7535358566887641088-vJ5t?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAC6Q_sABqubbeag0wRQt4Cqt0JYOmy7QIz8
-      }
-      ]
+      "links": []
     },
     {
-      "title": "The Berlin Pride terrorist Attack: How Europe remains vulnerable",
-      "type": "Briefing Note",
-      "year": "2026",
-      "authors": "Amyelle Noppeney",
-      "venue": "CISES - Centre for International Security and Economic Strategy",
-      "cover": "images/cises-berlin-pride.jpg",
-      "summary": "What does Berlin's Pride terrorist attack reveal about European security gaps? During Berlin’s Christopher Street Day celebrations, a car drove into the crowd near the Brandenburg Gate, killing one person and injuring dozens. The attacker, a 21-year-old German citizen who claimed responsibility on behalf of ISIS, fits the profile of the homegrown lone actor that European security agencies struggle most to detect. The attack underscores how public festivals, open streets, and minority communities remain exposed despite years of strengthened counter-terrorism measures.",
-      "featured": true,
-      "links": [
-        {
-          "label": "Read online",
-          "url": "https://cises.org/2026/09/04/the-berlin-pride-terrorist-attack-how-europe-remains-vulnerable/"
-        }
-      ]
-    },
+  "title": "The Berlin Pride terrorist Attack: How Europe remains vulnerable",
+  "type": "Briefing Note",
+  "year": "2026",
+  "authors": "Amyelle Noppeney",
+  "venue": "CISES - Centre for International Security and Economic Strategy",
+  "cover": "images/cises-berlin-pride.jpg",
+  "summary": "What does Berlin's Pride terrorist attack reveal about European security gaps? During Berlin’s Christopher Street Day celebrations, a car drove into the crowd near the Brandenburg Gate, killing one person and injuring dozens. The attacker, a 21-year-old German citizen who claimed responsibility on behalf of ISIS, fits the profile of the homegrown lone actor that European security agencies struggle most to detect. The attack underscores how public festivals, open streets, and minority communities remain exposed despite years of strengthened counter-terrorism measures.",
+  "featured": true,
+  "links": [
+    {
+      "label": "Read online",
+      "url": "https://cises.org/2026/09/04/the-berlin-pride-terrorist-attack-how-europe-remains-vulnerable/"
+    }
+  ]
+}
     {
       "type": "Policy Brief",
       "year": "2024",
